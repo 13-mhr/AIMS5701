@@ -1,0 +1,89 @@
+{
+  "manifest_sha256": "b08cb4873dcc3b5aaccc3578786372fa3cfae595d280a0ec636ce2927e24f3ac",
+  "input_split_sha256": "f2744061d54be29d737ee706b044ad7d49662400e3da7dabe5df361446d98ebc",
+  "subsets_sha256": "cd2cd30693f1509d1579ed942db29064c0de101791397ed0090375cc49089631",
+  "mapping": {
+    "6": "Glass",
+    "9": "Glass",
+    "23": "Glass",
+    "26": "Glass",
+    "0": "Metal",
+    "8": "Metal",
+    "10": "Metal",
+    "12": "Metal",
+    "28": "Metal",
+    "50": "Metal",
+    "52": "Metal",
+    "30": "Paper",
+    "31": "Paper",
+    "32": "Paper",
+    "33": "Paper",
+    "34": "Paper",
+    "4": "Plastic",
+    "5": "Plastic",
+    "7": "Plastic",
+    "21": "Plastic",
+    "24": "Plastic",
+    "27": "Plastic",
+    "29": "Plastic",
+    "36": "Plastic",
+    "39": "Plastic",
+    "47": "Plastic",
+    "49": "Plastic",
+    "55": "Plastic"
+  },
+  "taco_commit": "70479ad9adc3da971a8ae75ac97eb1026910eec7",
+  "trash_commit": "6fa2b878c6c1b4304b91109070ce0edf9279bb31",
+  "candidates": {
+    "Glass": 204,
+    "Plastic": 1805,
+    "Metal": 487,
+    "Paper": 173
+  },
+  "download_missing_instances": {},
+  "counts": {
+    "RealWaste": {
+      "Food Organics": 82,
+      "Glass": 84,
+      "Metal": 158,
+      "Paper": 100,
+      "Plastic": 184
+    },
+    "TACO": {
+      "Glass": 204,
+      "Plastic": 1805,
+      "Metal": 487,
+      "Paper": 173
+    },
+    "TrashNet": {
+      "Glass": 498,
+      "Metal": 409,
+      "Paper": 594,
+      "Plastic": 480
+    }
+  },
+  "conflicting_external_ids": [
+    "trash/glass115.jpg",
+    "trash/glass176.jpg",
+    "trash/glass389.jpg",
+    "trash/metal91.jpg",
+    "trash/plastic152.jpg",
+    "trash/plastic332.jpg"
+  ],
+  "duplicate_pairs": 6,
+  "source_cross_split_pairs": 1,
+  "near_duplicate_rule": "pHash64 Hamming <=4 and 32x32 RGB mean absolute difference <=8; exact pixels also match",
+  "configs": [
+    "frozen/10/noaug",
+    "frozen/200/noaug",
+    "frozen/200/aug",
+    "layer4/200/noaug",
+    "layer4/200/aug"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "case_comparison": "seed 0, n=200, no augmentation; fixed sample seed 5701"
+}
