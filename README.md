@@ -4,7 +4,7 @@ AIMS 5701 · The Chinese University of Hong Kong
 
 Haoran Mei, Siwei Chen and Boxuan Zha
 
-**[Read the final report](report.md) · [Download the submission PDF](report.pdf)**
+**[Read the final report](report.md) · [Download the submission PDF](report.pdf) · [View the research poster (90 × 161 cm)](poster/AIMS5701_Poster_90x161cm.pdf)**
 
 We study how the number of labeled landfill images affects a scratch-trained CNN and a frozen ImageNet ResNet-18. We then measure how training choices transfer to white-background product images and TACO litter crops from indoor and outdoor settings. A 50:50 blend selected on RealWaste validation data reached 0.8969 five-class macro-F1 on RealWaste and four-class scores of 0.6512 on TrashNet and 0.2957 on TACO.
 
