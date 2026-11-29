@@ -1,0 +1,7 @@
+first,second,domain1,domain2,split1,split2,hamming,rgb_mad,same_pixels
+data/raw/Food Organics/Food Organics_81.jpg,data/raw/Food Organics/Food Organics_82.jpg,RealWaste,RealWaste,train,train,4,1.677,False
+data/raw/Plastic/Plastic_218.jpg,data/raw/Plastic/Plastic_230.jpg,RealWaste,RealWaste,train,train,4,6.356,False
+data/raw/Metal/Metal_658.jpg,data/raw/Metal/Metal_655.jpg,RealWaste,RealWaste,train,test,2,6.227,False
+trash/glass115.jpg,trash/metal91.jpg,TrashNet,TrashNet,test,test,0,0.0,True
+trash/glass176.jpg,trash/plastic152.jpg,TrashNet,TrashNet,test,test,0,0.0,True
+trash/glass389.jpg,trash/plastic332.jpg,TrashNet,TrashNet,test,test,0,0.0,True

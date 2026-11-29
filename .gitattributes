@@ -1,0 +1,6 @@
+# Preserve the bytes used by the recorded dataset and artifact hashes.
+/splits/split.csv -text
+/splits/subsets.json -text
+/results/cross/**/*.csv -text
+/results/cross/**/*.json -text
+*.pdf binary

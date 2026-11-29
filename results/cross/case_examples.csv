@@ -1,0 +1,10 @@
+sample_id,group,total,domain,split,source_id,label,path,box,width,height,pixel_digest,frozen,tuned
+trash/paper423.jpg,Both correct,1459,TrashNet,test,paper423.jpg,Paper,data/cross_cache/trashnet/Paper/paper423.jpg,,,,060e9838bba68a61f64801aacb8ac4a1bd156204f81c436eb685da8d562cad8f,Paper,Paper
+trash/paper69.jpg,Both correct,1459,TrashNet,test,paper69.jpg,Paper,data/cross_cache/trashnet/Paper/paper69.jpg,,,,23269e0f1df633b26b84eada8a646525487058fb7ccd619cec43f09575b0ec79,Paper,Paper
+trash/paper419.jpg,Both correct,1459,TrashNet,test,paper419.jpg,Paper,data/cross_cache/trashnet/Paper/paper419.jpg,,,,5f4fdb96758d3673521c241825e0e058fafbff429ecf65ff919032fcce87d0df,Paper,Paper
+taco/4589,Corrected by tuning,639,TACO,test,1447,Plastic,data/cross_cache/taco/batch_9/000047.jpg,"844,2285,1029,2476",2448,3264,1071ccfe45b036602d1f95362ed56eeb722fb511ab81fe77097437a1b90a4ec2,Food Organics,Plastic
+trash/metal26.jpg,Corrected by tuning,639,TrashNet,test,metal26.jpg,Metal,data/cross_cache/trashnet/Metal/metal26.jpg,,,,06a2ad64cfe8e53a58e99decd72a980fabfaa9a622518d214566decd74223869,Glass,Metal
+taco/2798,Corrected by tuning,639,TACO,test,895,Plastic,data/cross_cache/taco/batch_4/000019.JPG,"2358,1359,2585,1503",3264,2448,d919d79458e29329ed306f1a6034d6547a1ca9def2a67cc2fde7978f88afbe45,Glass,Plastic
+trash/metal154.jpg,Lost after tuning,491,TrashNet,test,metal154.jpg,Metal,data/cross_cache/trashnet/Metal/metal154.jpg,,,,9fc23d9121e4bf22d369cef7246fd5474c3fdeeb8ed243092c31b63ea48d4e94,Metal,Glass
+taco/1368,Lost after tuning,491,TACO,test,389,Plastic,data/cross_cache/taco/batch_12/000088.jpg,"605,148,651,196",4160,3120,f3fd34dcd8f01d69b209cd9cc38680b68a96b03f623edaca6e95c13d99bd36a0,Plastic,Glass
+trash/metal77.jpg,Lost after tuning,491,TrashNet,test,metal77.jpg,Metal,data/cross_cache/trashnet/Metal/metal77.jpg,,,,5209f74d73c543245f7b0819bb808a09eca05a0da99c9363ee836c918c7db9f6,Metal,Paper
